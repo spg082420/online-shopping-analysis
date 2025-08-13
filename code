@@ -1,0 +1,514 @@
+
+-- 数据清洗
+-- 删除无价值行
+delete from file
+where CustomerID is null;
+
+-- 将null转为0/‘’
+UPDATE file
+SET Coupon_Code = ''
+WHERE Coupon_Code IS NULL;
+
+UPDATE file
+SET Discount_pct = 0
+WHERE Discount_pct IS NULL;
+
+select *
+from file
+where CustomerID is null;
+-- 去重行
+SELECT f1.*
+FROM file f1
+JOIN file f2
+ON f1.CustomerID = f2.CustomerID
+   AND f1.Gender = f2.Gender
+   AND f1.Location = f2.Location
+   AND f1.Tenure_Months = f2.Tenure_Months
+   AND f1.Transaction_Date = f2.Transaction_Date
+   AND f1.Product_SKU = f2.Product_SKU
+   AND f1.Product_Description = f2.Product_Description
+   AND f1.Product_Category = f2.Product_Category
+   AND f1.Quantity = f2.Quantity
+   AND f1.Avg_Price = f2.Avg_Price
+   AND f1.Delivery_Charges = f2.Delivery_Charges
+   AND f1.Coupon_Status = f2.Coupon_Status
+   AND f1.GST = f2.GST
+   AND f1.Date = f2.Date
+   AND f1.Offline_Spend = f2.Offline_Spend
+   AND f1.Online_Spend = f2.Online_Spend
+   AND f1.Month = f2.Month
+   AND f1.Coupon_Code = f2.Coupon_Code
+   AND f1.Discount_pct = f2.Discount_pct
+   AND f1.Transaction_ID = f2.Transaction_ID
+   AND f1.id > f2.id;
+-- 结果显示无重行
+
+-- 增加列别字段
+-- 增加每条交易的总价（数量*单价）
+alter  table file
+add column sales_amount decimal(10,2);
+update file
+set file.sales_amount = Quantity * Avg_Price;
+
+
+-- 增加每条交易的税额
+alter  table file
+add column tax_amount decimal(10,2);
+update file
+set file.tax_amount = file.sales_amount * (1 - Discount_pct/100) * GST;
+
+select *
+from file
+where tax_amount is null;
+-- 增加每条交易的实际收入
+alter  table file
+add column actual_receive decimal(10,2);
+update file
+set file.actual_receive = file.sales_amount * (1 - Discount_pct/100) + Delivery_Charges + file.tax_amount;
+
+select *
+from file
+where actual_receive is null;
+-- 拆分表格
+-- 判断Tenure_Months是否唯一
+select customerid,count(distinct Tenure_Months)
+from file
+group by customerid;
+-- 结果为1
+
+-- 创建客户表
+create table customer(
+    customer_id int primary key ,
+    gender nvarchar(5),
+    location varchar(20),
+    tenure_month int
+);
+
+-- 创建产品表
+create table product(
+    product_sku varchar(20) primary key ,
+    product_description varchar(100),
+    product_category varchar(20)
+);
+
+-- 创建交易表
+-- 由于Transaction_ID并不唯一 自增一列为主键
+create table orders(
+    transaction int auto_increment primary key ,
+    customer_id int,
+    transaction_id int,
+    product_sku varchar(20),
+    quantity int,
+    avg_price decimal(10,2),
+    delivery_charges decimal(10,2),
+    coupon_status varchar(20),
+    gst decimal(5,2),
+    transaction_date date,
+    month int,
+    coupon_code varchar(10),
+    discount_pct decimal(5,2),
+    sales_amount decimal(10,2),
+    tax_amount decimal(10,2),
+    actual_receive decimal(10,2),
+    foreign key (customer_id) references customer(customer_id),
+    foreign key (product_sku) references product(product_sku)
+);
+
+-- 创建消费表 online_spend和onlin_spend 官方描述为线上线下消费额，但发现其并不随日期严格递增，并且同一用户相同日期是相同的，推测为余额快照or确为消费额 有退费情况
+create table spend(
+    customer_id int,
+    transaction_date date,
+    offline_spend decimal(10,2),
+    online_spend decimal(10,2),
+    primary key (customer_id,transaction_date),
+    foreign key (customer_id) references customer(customer_id)
+) ;
+-- 向客户表插入客户信息
+insert into customer(customer_id, gender, location, tenure_month)
+select distinct customerid,gender,Location,Tenure_Months
+from file;
+
+-- 向产品表插入产品信息
+insert into product(product_sku, product_description, product_category)
+select distinct Product_SKU,Product_Description,Product_Category
+from file;
+
+-- 向订单表插入订单信息
+insert into orders(
+                   customer_id,
+                   transaction_id,
+                   product_sku,
+                   quantity,
+                   avg_price,
+                   delivery_charges,
+                   coupon_status,
+                   gst,
+                   transaction_date,
+                   month,
+                   coupon_code,
+                   discount_pct,
+                   sales_amount,
+                   tax_amount,
+                   actual_receive
+                   )
+SELECT CustomerID,Transaction_ID,Product_SKU,Quantity,Avg_Price,Delivery_Charges,
+       Coupon_Status,GST,Transaction_Date,Month,Coupon_Code,Discount_pct,
+       sales_amount,tax_amount,actual_receive
+from file;
+
+-- 向消费表插入数据
+insert into spend(customer_id, transaction_date, offline_spend, online_spend)
+select distinct CustomerID,Transaction_Date,offline_spend, online_spend
+from file;
+
+
+-- 数据分析
+-- 用户性别分布
+select gender,count(*) cus_cnt_gen
+from customer
+group by gender;
+
+-- 用户平均关联月数by_gender
+select gender,avg(tenure_month) avgtenure_gen
+from customer
+group by gender;
+
+-- 各类总销售数量
+select p.product_category,sum(o.quantity) total_soldnum_bycate
+from orders o
+join product p on o.product_sku = p.product_sku
+group by p.product_category
+order by total_soldnum_bycate desc;
+
+-- 各月平均折扣
+select month,round(avg(discount_pct/100),2) avg_discount_bymonth
+from orders
+group by month
+order by month;
+
+-- 用户spend情况（取最近一次的spend）
+create table  last_spend_info(
+    customer_id int primary key ,
+    last_date date ,
+    offline_spend decimal(10,2),
+    online_spend decimal(10,2),
+    foreign key (customer_id) references customer(customer_id)
+);
+insert into last_spend_info(customer_id, last_date, offline_spend, online_spend)
+select s.customer_id,t.last_date,offline_spend,online_spend
+from spend s
+join (
+    select customer_id,max(transaction_date) last_date
+    from spend
+    group by customer_id
+) t
+on s.customer_id = t.customer_id
+where s.transaction_date= t.last_date;
+
+-- 计算top10用户total_spend(spend为余额)
+select customer_id, offline_spend + online_spend top10_total_spend_bycus
+from last_spend_info
+order by top10_total_spend_bycus desc
+limit 10;
+
+-- 计算top10用户all_spend(from fill spend为消费)
+select CustomerID,offline_spend_sum+online_spend_sum top10_overall_spend_bycus
+from (
+    select CustomerID,
+       sum(Offline_Spend) offline_spend_sum,
+       sum(Online_Spend) online_spend_sum
+    from file
+    group by CustomerID
+     ) s
+order by top10_overall_spend_bycus desc
+limit 10;
+-- 结果和销售额/用户花费差距巨大 推测该字段确实不是客户消费金额
+
+-- 计算top10用户sales_amount
+select c.customer_id,sum(sales_amount) total_saleamount_bycus
+from customer c
+join orders o
+on c.customer_id = o.customer_id
+group by c.customer_id
+order by total_saleamount_bycus desc
+limit 10;
+
+-- 计算top10用户cost
+select c.customer_id,sum(actual_receive) total_cost_bycus
+from customer c
+join orders o
+on c.customer_id = o.customer_id
+group by c.customer_id
+order by total_cost_bycus desc
+limit 10;
+
+-- 计算花费最多用户的消费情况
+select p.product_category,count(transaction_id) total_transanctions,
+       sum(o.quantity) totalquantity,sum(actual_receive) total_cost
+from orders o
+join product p on o.product_sku = p.product_sku
+where customer_id = 12748
+group by p.product_category
+order by total_cost desc;
+
+-- top5货物类别销售数量及占总体比例
+select t.product_category,t.total_soldnum_bycate,
+       concat(format(100.0*t.total_soldnum_bycate / sum(total_soldnum_bycate) over(),2),'%')
+from(
+    select p.product_category,sum(o.quantity) total_soldnum_bycate
+    from orders o
+    join product p on o.product_sku = p.product_sku
+    group by p.product_category
+    ) t
+order by t.total_soldnum_bycate desc
+limit 5;
+
+-- top10商品信息
+select p.product_sku,p.product_description,sum(quantity) total_sale_quantity,sum(sales_amount) total_sale_revernue
+from orders o
+join product p on o.product_sku = p.product_sku
+group by p.product_sku,p.product_description
+order by total_sale_revernue desc
+limit 10;
+
+-- 年度销售趋势
+select month,sum(quantity) total_quantity,sum(sales_amount) total_sales_amount
+from orders
+group by month
+order by total_sales_amount;
+
+-- 优惠卷状态数量
+select coupon_status,count(*) coupon_cnt
+from orders
+group by coupon_status;
+
+-- 优惠卷状态按月计数
+select month,coupon_status,count(*) coupon_cnt_bymon
+from orders
+group by month,coupon_status
+order by month,coupon_status;
+
+-- 各产品类目优惠卷使用汇总
+select p.product_category,count(*) used_coupon_cnt
+from orders o
+join product p on o.product_sku = p.product_sku
+where coupon_status = 'used'
+group by p.product_category
+order by used_coupon_cnt desc;
+
+-- 不同性别和入住时长区间的客户数量
+SELECT
+    Gender,   -- 客户性别
+    CASE
+        WHEN tenure_month <= 12 THEN '0-12 months'
+        WHEN tenure_month <= 24 THEN '13-24 months'
+        WHEN tenure_month <= 36 THEN '25-36 months'
+        ELSE 'Over 36 months'
+    END AS tenure_range,   -- 根据客户入驻月份划分区间
+    COUNT(*) AS CustomerCount  -- 每组的客户数量
+FROM
+    customer
+GROUP BY
+    Gender,
+    CASE
+        WHEN tenure_month <= 12 THEN '0-12 months'
+        WHEN tenure_month <= 24 THEN '13-24 months'
+        WHEN tenure_month <= 36 THEN '25-36 months'
+        ELSE 'Over 36 months'
+    END
+ORDER BY
+    Gender, tenure_range;
+
+select count(distinct  CustomerID)
+from file
+where month = 5;
+
+select CustomerID,Transaction_ID,Transaction_Date,Product_SKU,Quantity,Avg_Price,Offline_Spend,Online_Spend,sales_amount
+from file;
+
+SELECT
+    customer_id,
+    last_date,
+    'Offline' AS Channel,
+    offline_spend AS Spend
+FROM last_spend_info
+WHERE offline_spend IS NOT NULL
+
+UNION ALL
+
+SELECT
+    customer_id,
+    last_date,
+    'Online' AS Channel,
+    online_spend AS Spend
+FROM last_spend_info
+WHERE online_spend IS NOT NULL
+order by customer_id,last_date;
+
+-- 每月流失率和复购率
+WITH cm AS (
+  -- 每个客户每月活跃标记
+  SELECT customer_id,
+         DATE_FORMAT(transaction_date,'%Y-%m-01') AS month_start
+  FROM orders
+  GROUP BY customer_id, month_start
+),
+months AS (
+  SELECT DISTINCT month_start FROM cm
+),
+customers AS (
+  SELECT DISTINCT customer_id FROM cm
+),
+grid AS (
+  SELECT c.customer_id, m.month_start
+  FROM customers c CROSS JOIN months m
+),
+cm_flag AS (
+  SELECT g.customer_id, g.month_start,
+         CASE WHEN cm.customer_id IS NULL THEN 0 ELSE 1 END AS active
+  FROM grid g
+  LEFT JOIN cm
+    ON cm.customer_id = g.customer_id
+   AND cm.month_start = g.month_start
+),
+first_active AS (
+  -- 每个客户第一次活跃的月份
+  SELECT customer_id, MIN(month_start) AS first_month
+  FROM cm
+  GROUP BY customer_id
+)
+SELECT
+  curr.month_start AS month,
+
+  -- 流失客户数
+  SUM(CASE WHEN prev.active = 1 AND curr.active = 0 THEN 1 ELSE 0 END) AS churn_count,
+
+  -- 上月活跃客户数
+  SUM(prev.active) AS prev_active_count,
+
+  -- 流失率
+  CASE WHEN SUM(prev.active)=0 THEN NULL
+       ELSE ROUND(SUM(CASE WHEN prev.active = 1 AND curr.active = 0 THEN 1 ELSE 0 END) / SUM(prev.active),4)
+  END AS churn_rate,
+
+  -- 复购客户数（当月活跃且首次活跃时间 < 当月）
+  SUM(
+    CASE WHEN curr.active = 1
+              AND fa.first_month < curr.month_start
+         THEN 1 ELSE 0 END
+  ) AS repeat_customer_count,
+
+  -- 当月活跃客户数
+  SUM(curr.active) AS curr_active_count,
+
+  -- 复购率
+  CASE WHEN SUM(curr.active)=0 THEN NULL
+       ELSE ROUND(SUM(
+         CASE WHEN curr.active = 1
+                   AND fa.first_month < curr.month_start
+              THEN 1 ELSE 0 END
+       ) / SUM(curr.active),4)
+  END AS repeat_rate
+
+FROM cm_flag curr
+LEFT JOIN cm_flag prev
+  ON prev.customer_id = curr.customer_id
+  AND prev.month_start = DATE_FORMAT(DATE_SUB(STR_TO_DATE(curr.month_start, '%Y-%m-%d'), INTERVAL 1 MONTH), '%Y-%m-01')
+LEFT JOIN first_active fa
+  ON fa.customer_id = curr.customer_id
+GROUP BY curr.month_start
+ORDER BY curr.month_start;
+
+-- rfm分群
+WITH base AS (
+    SELECT
+        customer_id,
+        MAX(transaction_date) AS last_purchase_date,
+        COUNT(DISTINCT transaction_date) AS frequency,
+        SUM(sales_amount) AS monetary
+    FROM orders
+    GROUP BY customer_id
+),
+rfm_raw AS (
+    SELECT
+        customer_id,
+        DATEDIFF('2020-01-01', last_purchase_date) AS recency,  -- 假设分析日期是 2020-01-01
+        frequency,
+        monetary
+    FROM base
+),
+rfm_score AS (
+    SELECT
+        customer_id,
+        -- R 越小越好 → ASC
+        NTILE(5) OVER (ORDER BY recency desc ) AS r_score,
+        -- F 越大越好 → DESC
+        NTILE(5) OVER (ORDER BY frequency asc) AS f_score,
+        -- M 越大越好 → DESC
+        NTILE(5) OVER (ORDER BY monetary asc) AS m_score,
+        recency,
+        frequency,
+        monetary
+    FROM rfm_raw
+)
+SELECT
+    customer_id,
+    r_score,
+    f_score,
+    m_score,
+    CONCAT(r_score, f_score, m_score) AS rfm_code,
+    recency,
+    frequency,
+    monetary
+FROM rfm_score;
+
+-- 销售额累计占比
+WITH ranked AS (
+    SELECT
+        customer_id,
+        SUM(sales_amount) AS total_monetary
+    FROM orders
+    GROUP BY customer_id
+),
+sorted AS (
+    SELECT
+        customer_id,
+        total_monetary,
+        ROW_NUMBER() OVER (ORDER BY total_monetary DESC) AS rn,
+        SUM(total_monetary) OVER (ORDER BY total_monetary DESC) AS running_total,
+        SUM(total_monetary) OVER () AS grand_total,
+        COUNT(*) OVER () AS customer_count
+    FROM ranked
+)
+SELECT
+    customer_id,
+    total_monetary,
+    CAST(rn AS FLOAT) / customer_count AS customer_ratio, -- 客户累计占比
+    running_total / grand_total AS sales_ratio              -- 销售额累计占比
+FROM sorted
+ORDER BY total_monetary DESC;
+
+-- 优惠券订单 vs 非优惠券订单客单价
+SELECT
+    CASE
+        WHEN coupon_status = 'Used' THEN '优惠券订单'
+        ELSE '非优惠券订单'
+    END AS order_type,
+    ROUND(SUM(sales_amount) / COUNT(DISTINCT transaction_id), 2) AS avg_order_value
+FROM orders
+GROUP BY
+    CASE
+        WHEN coupon_status = 'Used' THEN '优惠券订单'
+        ELSE '非优惠券订单'
+    END;
+
+
+
+
+
+
+
+
+
+
+

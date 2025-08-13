@@ -1,0 +1,6 @@
+product_category,total_soldnum_bycate,"concat(format(100.0*t.total_soldnum_bycate / sum(total_soldnum_bycate) over(),2),'%')"
+Office,88383,37.13%
+Apparel,32438,13.63%
+Drinkware,30501,12.81%
+Lifestyle,24881,10.45%
+Nest-USA,21430,9.00%

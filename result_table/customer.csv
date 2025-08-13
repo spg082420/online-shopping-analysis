@@ -1,0 +1,1469 @@
+customer_id,gender,location,tenure_month
+12346,F,New York,31
+12347,M,New York,20
+12348,M,California,39
+12350,M,California,25
+12356,F,Chicago,31
+12359,M,New York,41
+12370,F,New York,21
+12373,F,New York,23
+12377,F,California,27
+12383,M,New York,32
+12386,M,California,38
+12388,M,Chicago,31
+12393,F,Chicago,39
+12395,F,New Jersey,10
+12402,F,California,22
+12410,M,California,8
+12413,F,New Jersey,15
+12414,M,New York,43
+12415,M,Chicago,29
+12417,F,California,37
+12421,F,California,38
+12422,M,Chicago,50
+12423,M,New York,9
+12427,F,New York,37
+12429,F,New Jersey,43
+12431,F,New Jersey,14
+12433,M,California,32
+12434,F,Chicago,32
+12437,F,New Jersey,50
+12441,F,Chicago,39
+12451,M,Washington DC,49
+12464,M,New York,26
+12468,F,California,9
+12471,F,California,11
+12472,F,New Jersey,2
+12474,F,New York,17
+12476,M,Chicago,14
+12477,F,California,10
+12480,M,California,22
+12481,F,California,49
+12483,F,New York,39
+12484,M,California,44
+12489,M,California,2
+12490,F,New York,26
+12494,F,California,28
+12500,F,Washington DC,46
+12501,M,Chicago,8
+12502,F,California,23
+12503,F,Chicago,36
+12510,F,California,25
+12515,F,New York,28
+12523,F,Chicago,35
+12524,F,Washington DC,20
+12527,F,Chicago,25
+12528,F,New York,43
+12530,M,California,29
+12539,M,Chicago,13
+12540,F,Chicago,25
+12551,M,Chicago,41
+12553,F,Chicago,8
+12557,M,New York,50
+12559,F,California,25
+12567,F,Washington DC,23
+12574,F,California,48
+12577,F,New Jersey,10
+12578,F,Chicago,8
+12583,M,Chicago,33
+12585,F,New Jersey,4
+12586,M,California,3
+12591,F,California,25
+12594,F,California,13
+12600,M,New York,39
+12601,F,California,10
+12605,F,New York,37
+12609,F,Chicago,3
+12621,M,California,44
+12625,M,New Jersey,26
+12626,F,California,30
+12637,F,California,13
+12643,M,New York,48
+12645,F,New Jersey,50
+12647,M,New York,28
+12649,M,Chicago,33
+12651,M,New York,44
+12652,M,New York,21
+12662,M,Chicago,21
+12664,M,Chicago,14
+12665,F,Chicago,10
+12666,M,California,13
+12668,F,California,32
+12672,F,California,43
+12673,M,California,4
+12676,F,California,38
+12678,M,New York,27
+12681,M,Chicago,27
+12682,F,Chicago,33
+12683,M,Chicago,15
+12686,M,Chicago,30
+12691,F,California,7
+12693,F,Chicago,4
+12705,F,New Jersey,45
+12708,F,California,25
+12709,M,Washington DC,36
+12712,M,Chicago,37
+12720,F,Chicago,20
+12721,F,California,5
+12724,M,California,19
+12725,F,New Jersey,48
+12726,M,Chicago,25
+12727,M,Chicago,6
+12728,F,California,5
+12731,F,California,28
+12734,F,California,27
+12735,M,Washington DC,5
+12736,F,New York,3
+12738,M,New York,42
+12744,M,New York,16
+12747,F,Chicago,9
+12748,F,Chicago,28
+12753,F,New York,13
+12754,F,California,11
+12755,F,Chicago,37
+12763,F,California,48
+12764,F,Chicago,25
+12766,F,Chicago,22
+12775,M,California,21
+12778,F,Chicago,42
+12779,F,California,28
+12782,F,Chicago,19
+12785,F,New Jersey,36
+12791,F,Washington DC,26
+12793,F,Chicago,39
+12797,M,California,34
+12808,M,California,32
+12820,M,California,24
+12826,M,California,33
+12829,M,New Jersey,15
+12836,M,Chicago,6
+12838,F,California,31
+12839,F,California,45
+12841,F,California,19
+12842,F,New Jersey,27
+12853,M,New York,11
+12854,M,New York,42
+12855,F,New York,33
+12865,M,New Jersey,34
+12867,M,Chicago,32
+12868,F,California,8
+12870,F,California,28
+12872,M,New Jersey,20
+12875,F,New Jersey,24
+12877,F,New Jersey,23
+12908,M,Washington DC,32
+12913,F,New York,21
+12915,F,Washington DC,3
+12916,F,New York,2
+12921,M,New York,49
+12924,M,California,45
+12928,F,Chicago,21
+12929,F,Chicago,26
+12931,F,New York,44
+12935,F,New York,23
+12939,F,Chicago,19
+12942,F,New Jersey,4
+12944,F,California,43
+12947,M,California,48
+12951,F,New York,18
+12956,F,Chicago,48
+12957,F,Chicago,44
+12963,M,New York,9
+12967,F,New York,34
+12970,F,California,2
+12971,F,Washington DC,43
+12980,M,California,23
+12989,F,California,5
+12990,F,California,47
+12997,F,California,45
+13000,M,New Jersey,32
+13001,F,Chicago,45
+13002,F,Washington DC,44
+13004,F,California,37
+13008,F,Chicago,48
+13011,F,New York,18
+13013,M,Chicago,13
+13021,M,Chicago,29
+13027,F,New York,15
+13029,F,New York,35
+13030,M,California,39
+13033,M,California,50
+13034,F,Chicago,40
+13047,M,California,43
+13048,M,Chicago,45
+13049,M,New York,3
+13050,F,Chicago,10
+13064,M,New Jersey,15
+13065,F,Chicago,32
+13068,F,California,47
+13069,F,New York,38
+13077,F,New York,45
+13078,F,California,28
+13081,F,New York,5
+13082,M,Chicago,45
+13089,F,New Jersey,25
+13090,M,New Jersey,4
+13092,F,Washington DC,2
+13093,M,California,35
+13094,M,Washington DC,10
+13097,M,California,33
+13098,F,California,5
+13102,F,New York,10
+13104,F,New York,20
+13107,F,California,20
+13108,F,Chicago,45
+13110,F,New York,36
+13113,M,New Jersey,44
+13115,F,Chicago,26
+13117,M,New Jersey,30
+13124,M,New York,4
+13126,F,Washington DC,37
+13136,F,California,48
+13137,M,California,37
+13138,F,California,21
+13140,M,New York,34
+13141,F,Chicago,25
+13144,M,California,38
+13145,F,California,4
+13148,M,New York,16
+13155,F,California,8
+13158,F,New York,47
+13161,F,Chicago,4
+13162,F,New York,14
+13165,F,Chicago,31
+13168,F,Chicago,24
+13173,F,California,8
+13174,M,Chicago,25
+13178,F,California,9
+13183,F,New York,42
+13187,F,Chicago,50
+13198,M,California,50
+13199,M,California,47
+13208,F,Chicago,4
+13209,F,California,18
+13211,F,Chicago,33
+13221,F,New York,35
+13225,F,New York,50
+13230,M,California,30
+13233,M,Chicago,30
+13238,M,California,19
+13240,F,California,24
+13246,F,California,25
+13253,M,Chicago,38
+13255,M,California,15
+13263,M,New Jersey,16
+13266,F,Washington DC,12
+13267,M,California,46
+13269,F,California,41
+13270,M,Chicago,7
+13280,F,California,43
+13284,F,Chicago,14
+13295,F,New York,33
+13304,M,California,12
+13305,F,Chicago,38
+13309,M,Chicago,14
+13310,M,New Jersey,15
+13313,M,California,42
+13317,F,Chicago,17
+13319,F,Chicago,27
+13324,F,Chicago,24
+13327,F,Chicago,14
+13328,M,Chicago,18
+13329,M,Chicago,2
+13330,F,New York,47
+13368,M,California,43
+13369,F,New York,24
+13370,M,Washington DC,41
+13385,F,Chicago,26
+13394,M,Washington DC,6
+13396,M,Chicago,25
+13397,M,California,40
+13402,M,Chicago,42
+13405,F,New York,7
+13408,M,Chicago,30
+13418,F,New York,22
+13426,M,Chicago,38
+13448,F,California,41
+13451,M,California,12
+13455,F,New York,38
+13458,F,California,33
+13468,M,New York,33
+13473,F,New York,5
+13481,M,Chicago,6
+13487,M,Washington DC,6
+13488,F,California,22
+13491,F,Chicago,16
+13494,M,California,33
+13495,M,New York,25
+13496,F,New York,21
+13497,F,New York,22
+13502,F,California,32
+13506,M,New Jersey,30
+13520,F,Chicago,19
+13523,F,Chicago,13
+13527,F,California,44
+13531,F,New Jersey,48
+13534,F,California,20
+13538,M,New York,32
+13539,M,New York,24
+13551,F,Chicago,46
+13552,F,New York,50
+13564,M,California,26
+13565,F,New Jersey,8
+13569,M,Chicago,14
+13576,M,New York,23
+13579,F,New York,49
+13581,F,California,47
+13584,M,Chicago,35
+13593,M,California,28
+13599,F,California,46
+13600,F,California,13
+13606,F,California,28
+13611,F,New York,5
+13614,M,Chicago,20
+13615,F,California,11
+13627,F,Chicago,49
+13629,F,New York,22
+13634,M,Chicago,21
+13649,F,California,34
+13652,F,Washington DC,35
+13656,M,Chicago,44
+13659,F,Chicago,8
+13668,F,Chicago,15
+13672,F,New Jersey,45
+13680,M,Washington DC,34
+13693,M,Chicago,3
+13694,F,California,44
+13700,M,Chicago,42
+13703,F,Chicago,18
+13705,F,Chicago,39
+13707,F,Chicago,28
+13709,F,New York,22
+13715,M,California,23
+13725,F,Chicago,48
+13728,F,New York,2
+13742,F,California,6
+13747,F,Chicago,21
+13748,F,California,30
+13750,M,New York,20
+13754,M,New York,7
+13756,F,California,6
+13758,M,Washington DC,46
+13764,M,New York,14
+13767,F,Chicago,29
+13769,F,New York,20
+13777,F,California,7
+13782,M,New Jersey,17
+13784,M,New York,30
+13786,M,Chicago,21
+13787,F,New Jersey,35
+13798,M,California,37
+13800,F,California,27
+13802,F,New Jersey,40
+13807,F,Chicago,33
+13815,F,California,33
+13817,M,California,14
+13819,F,California,7
+13824,M,Chicago,42
+13829,F,New York,38
+13831,F,California,35
+13837,F,California,5
+13838,F,California,5
+13842,F,New York,5
+13846,F,New Jersey,4
+13848,M,New York,35
+13854,F,Chicago,44
+13859,M,New York,45
+13862,M,California,32
+13869,F,New Jersey,6
+13871,F,New York,17
+13873,M,Chicago,24
+13874,F,California,39
+13880,F,New York,40
+13881,F,Chicago,22
+13883,M,California,36
+13890,F,New York,31
+13894,F,New York,16
+13898,F,New Jersey,23
+13901,F,California,10
+13911,M,Chicago,30
+13922,F,New Jersey,11
+13929,F,Washington DC,21
+13939,M,Chicago,36
+13941,F,New York,38
+13948,F,Chicago,9
+13953,F,Chicago,16
+13958,F,New Jersey,22
+13959,M,California,38
+13963,F,Chicago,40
+13969,F,New York,15
+13982,F,Chicago,13
+13983,M,California,30
+13984,F,New York,34
+13993,M,Chicago,49
+13999,F,Chicago,48
+14001,F,New York,10
+14006,F,New Jersey,3
+14016,M,California,41
+14030,F,California,5
+14031,F,Chicago,17
+14032,M,New York,50
+14037,M,California,24
+14040,F,New York,10
+14044,M,California,49
+14045,F,California,14
+14047,F,California,10
+14049,M,Chicago,45
+14051,M,Chicago,6
+14057,M,New York,39
+14060,F,Chicago,22
+14062,F,California,18
+14068,M,California,32
+14078,F,New York,7
+14081,F,California,49
+14082,F,New York,31
+14083,M,Chicago,41
+14085,F,New York,5
+14088,M,Washington DC,39
+14090,F,California,32
+14092,F,Chicago,41
+14099,M,New York,32
+14101,M,California,25
+14107,M,Chicago,11
+14113,M,Chicago,23
+14114,M,California,18
+14119,M,California,8
+14127,F,Chicago,17
+14130,F,New York,50
+14133,F,Chicago,32
+14135,F,Chicago,21
+14142,F,Chicago,21
+14146,M,California,29
+14150,M,Chicago,48
+14156,F,California,5
+14159,F,California,13
+14161,F,Chicago,41
+14167,M,California,29
+14175,M,California,37
+14176,F,New York,13
+14180,F,California,11
+14185,F,California,19
+14188,F,California,50
+14189,F,New York,7
+14194,M,Chicago,19
+14201,F,California,12
+14205,M,Chicago,26
+14206,F,Chicago,24
+14209,F,California,29
+14210,F,New York,18
+14213,F,California,25
+14215,F,New York,29
+14217,F,New York,10
+14220,F,California,19
+14221,F,New York,39
+14224,F,Chicago,3
+14229,M,Chicago,29
+14233,F,New Jersey,2
+14236,F,Chicago,18
+14237,F,Chicago,39
+14238,M,New York,21
+14239,F,California,46
+14242,F,Chicago,26
+14243,M,New York,46
+14248,M,Chicago,34
+14256,F,Chicago,7
+14257,F,Chicago,38
+14258,F,California,31
+14264,M,Chicago,16
+14270,M,New York,6
+14282,F,New Jersey,37
+14290,F,New York,17
+14292,M,New Jersey,22
+14293,F,California,18
+14295,F,Chicago,7
+14298,M,Chicago,41
+14299,F,Washington DC,18
+14307,F,California,28
+14309,F,New Jersey,49
+14312,M,Chicago,27
+14320,F,Chicago,29
+14321,F,Washington DC,24
+14329,F,California,22
+14334,M,California,41
+14341,F,Chicago,3
+14344,F,New York,15
+14355,F,New York,7
+14368,F,New York,4
+14373,F,Chicago,40
+14388,F,California,6
+14389,M,Washington DC,38
+14390,M,Chicago,37
+14395,M,New Jersey,4
+14396,M,New Jersey,9
+14401,F,California,20
+14404,M,Chicago,32
+14409,M,New York,15
+14410,F,New York,45
+14411,F,New York,17
+14413,F,Chicago,34
+14414,F,New Jersey,7
+14415,M,New Jersey,47
+14419,M,New York,20
+14426,F,California,13
+14428,F,Chicago,23
+14437,F,New York,3
+14438,F,New York,41
+14439,F,New York,48
+14440,F,New Jersey,10
+14441,M,New Jersey,19
+14442,F,California,44
+14443,F,New Jersey,41
+14448,F,California,42
+14449,M,New Jersey,39
+14450,F,New York,29
+14457,F,New Jersey,4
+14460,F,California,38
+14462,F,Chicago,42
+14466,F,Chicago,18
+14467,F,Chicago,34
+14472,F,Washington DC,10
+14479,F,California,17
+14487,F,Chicago,41
+14491,F,California,6
+14496,F,California,47
+14497,M,California,42
+14498,F,Chicago,25
+14501,F,Chicago,20
+14502,M,Chicago,22
+14505,F,California,8
+14506,F,California,34
+14514,F,Chicago,29
+14524,F,New York,15
+14525,F,New Jersey,48
+14527,M,California,43
+14532,F,Chicago,44
+14533,F,Chicago,30
+14534,M,California,14
+14540,F,New Jersey,12
+14541,F,California,24
+14543,M,Chicago,11
+14544,M,California,6
+14548,F,California,48
+14549,F,Chicago,22
+14553,F,California,25
+14560,M,Chicago,40
+14565,F,California,39
+14572,F,California,43
+14573,M,California,40
+14576,F,Chicago,26
+14577,M,California,36
+14587,F,Chicago,30
+14589,F,New York,48
+14594,M,California,5
+14595,F,New York,33
+14600,F,California,7
+14606,F,Chicago,33
+14608,F,California,48
+14616,F,New York,33
+14618,M,Chicago,13
+14621,F,New Jersey,41
+14625,F,Chicago,14
+14627,F,Chicago,46
+14639,M,Chicago,46
+14643,F,Washington DC,4
+14646,M,California,45
+14653,M,California,2
+14657,M,Chicago,2
+14659,F,New York,42
+14662,M,California,36
+14665,F,Chicago,4
+14667,F,California,30
+14669,F,New York,39
+14672,M,New York,8
+14673,M,New York,9
+14679,M,California,26
+14680,F,California,37
+14684,F,Chicago,4
+14688,F,New York,46
+14692,F,California,16
+14696,M,New York,48
+14701,M,Chicago,43
+14702,F,New York,50
+14708,F,Chicago,16
+14709,M,New York,45
+14713,F,Chicago,42
+14715,F,New Jersey,2
+14723,M,Chicago,4
+14729,M,Washington DC,43
+14732,F,New York,33
+14733,M,New York,30
+14735,M,Chicago,46
+14737,F,New Jersey,21
+14738,M,Chicago,13
+14739,F,New York,27
+14741,M,California,32
+14744,F,California,31
+14748,F,Chicago,31
+14755,F,New Jersey,50
+14761,F,California,17
+14766,M,New York,24
+14769,F,Chicago,26
+14770,M,New York,39
+14775,F,Chicago,25
+14776,F,New York,42
+14777,M,Chicago,40
+14778,M,Chicago,26
+14779,M,Chicago,17
+14782,M,California,12
+14784,F,New Jersey,25
+14794,F,New York,31
+14796,F,Chicago,3
+14798,F,California,37
+14800,M,Chicago,21
+14805,M,New York,20
+14810,M,California,21
+14813,F,New York,32
+14821,M,Chicago,41
+14825,F,California,34
+14828,F,New York,25
+14829,M,California,15
+14841,F,California,50
+14842,F,New Jersey,14
+14849,F,New Jersey,45
+14850,F,California,21
+14865,F,New Jersey,8
+14866,F,Chicago,43
+14867,F,Chicago,50
+14871,M,California,27
+14878,M,New York,12
+14889,M,Chicago,6
+14895,M,California,42
+14896,F,Washington DC,40
+14898,F,California,25
+14901,F,Chicago,4
+14907,M,Chicago,46
+14911,F,California,34
+14913,M,Washington DC,4
+14916,F,Chicago,42
+14932,M,New Jersey,35
+14944,F,California,18
+14952,F,New York,28
+14961,M,Washington DC,34
+14970,F,New York,46
+14976,M,New Jersey,17
+14978,M,Chicago,36
+14985,F,New York,4
+14987,F,California,3
+15002,M,Chicago,41
+15005,F,New York,30
+15012,F,California,42
+15018,F,California,22
+15021,F,Chicago,35
+15023,F,Chicago,40
+15024,F,New York,9
+15028,F,California,8
+15032,F,California,4
+15033,M,Chicago,10
+15034,M,New York,2
+15038,F,California,37
+15039,F,Chicago,19
+15044,F,California,31
+15046,F,New Jersey,4
+15048,M,California,17
+15052,F,Chicago,33
+15057,M,Chicago,12
+15058,M,New Jersey,8
+15059,F,Chicago,20
+15061,M,California,7
+15062,F,California,22
+15070,F,Washington DC,39
+15078,F,New York,6
+15079,F,California,45
+15081,M,Chicago,24
+15090,F,Chicago,17
+15093,M,California,46
+15100,M,California,49
+15101,F,New York,40
+15107,F,New York,20
+15110,F,New Jersey,8
+15111,M,New Jersey,9
+15139,M,New Jersey,16
+15144,F,Chicago,35
+15157,F,New Jersey,43
+15159,F,Chicago,29
+15160,F,Chicago,30
+15164,M,New York,28
+15165,F,New Jersey,36
+15167,M,California,2
+15171,F,New Jersey,48
+15174,M,Chicago,34
+15179,F,Chicago,19
+15180,F,California,41
+15181,F,New Jersey,20
+15189,F,Washington DC,11
+15192,F,Chicago,37
+15194,M,Chicago,33
+15197,F,Chicago,45
+15199,F,New Jersey,41
+15203,M,California,19
+15204,M,New Jersey,29
+15208,M,Chicago,16
+15211,M,California,40
+15213,M,Washington DC,41
+15215,F,California,15
+15218,M,New York,11
+15221,F,California,7
+15222,F,California,26
+15224,F,Chicago,28
+15226,F,Chicago,37
+15227,M,Washington DC,42
+15235,F,New Jersey,23
+15240,M,New York,40
+15246,F,California,2
+15260,F,Chicago,45
+15262,F,California,40
+15266,F,Chicago,22
+15270,F,Chicago,36
+15271,F,Chicago,37
+15279,M,California,10
+15281,F,California,36
+15288,M,California,50
+15290,F,New York,3
+15291,M,California,32
+15296,M,California,40
+15298,F,Chicago,2
+15299,M,Chicago,25
+15301,F,New Jersey,19
+15304,M,California,12
+15311,F,Chicago,40
+15312,F,Chicago,47
+15316,F,California,28
+15326,M,Chicago,45
+15329,F,California,48
+15332,F,California,30
+15339,F,Chicago,47
+15346,F,California,15
+15347,M,California,48
+15350,M,California,48
+15351,F,Washington DC,29
+15353,F,California,46
+15356,F,California,32
+15358,F,New Jersey,35
+15361,M,New York,2
+15363,M,New York,32
+15365,M,Chicago,30
+15366,M,California,37
+15370,F,New York,38
+15373,M,Washington DC,24
+15379,F,California,10
+15380,M,California,9
+15384,M,California,30
+15392,M,California,50
+15394,F,New Jersey,38
+15395,M,Chicago,4
+15415,M,Chicago,27
+15421,F,California,49
+15422,M,California,6
+15426,F,Chicago,17
+15443,M,Chicago,27
+15447,F,California,34
+15448,M,New York,24
+15454,M,Chicago,39
+15456,M,California,28
+15460,F,New York,4
+15464,F,Chicago,40
+15465,F,Chicago,14
+15468,F,Chicago,23
+15482,F,New York,18
+15485,M,New York,25
+15497,F,New Jersey,2
+15498,F,New York,14
+15502,F,New York,27
+15503,F,New York,45
+15510,F,New Jersey,15
+15512,F,California,42
+15513,F,Chicago,21
+15514,M,Chicago,22
+15518,F,New Jersey,7
+15525,M,New York,48
+15527,F,New York,21
+15529,M,California,16
+15532,F,California,23
+15535,F,Chicago,24
+15544,M,Chicago,22
+15545,F,California,39
+15547,M,New York,40
+15549,F,Chicago,5
+15555,F,Chicago,34
+15562,F,New York,26
+15563,F,Chicago,41
+15569,M,California,32
+15570,F,New Jersey,34
+15574,F,New York,5
+15579,F,California,21
+15581,F,California,18
+15587,M,Chicago,6
+15589,F,California,11
+15596,F,California,39
+15601,F,Chicago,46
+15602,F,New Jersey,10
+15605,F,California,21
+15606,F,Washington DC,15
+15607,F,Chicago,40
+15611,F,New York,4
+15615,M,Washington DC,19
+15620,M,Chicago,48
+15626,F,New Jersey,8
+15628,F,California,4
+15640,F,California,30
+15641,F,Chicago,6
+15646,M,California,10
+15649,M,California,22
+15658,M,Chicago,24
+15660,M,New Jersey,13
+15661,F,California,24
+15664,M,New York,10
+15673,M,New York,24
+15680,M,California,32
+15687,M,New York,20
+15689,M,California,16
+15694,F,New York,41
+15696,M,Chicago,12
+15708,F,Chicago,49
+15713,M,California,3
+15716,F,Chicago,2
+15719,F,Chicago,16
+15723,F,Washington DC,4
+15727,F,Chicago,40
+15732,F,Chicago,21
+15738,M,New Jersey,16
+15749,F,Chicago,44
+15750,F,California,7
+15752,F,New York,27
+15759,M,Washington DC,26
+15769,F,Chicago,25
+15777,F,Chicago,24
+15780,M,California,19
+15781,M,New Jersey,19
+15789,F,Chicago,28
+15797,F,California,27
+15799,M,New Jersey,31
+15805,M,Chicago,33
+15808,F,California,6
+15811,F,Chicago,27
+15812,F,Chicago,32
+15820,F,New Jersey,8
+15822,F,Chicago,4
+15823,M,New York,27
+15827,F,Chicago,3
+15831,F,California,39
+15834,M,Chicago,12
+15835,F,New York,46
+15838,F,Chicago,9
+15841,M,New York,6
+15845,M,Chicago,22
+15854,M,New York,44
+15856,M,Chicago,4
+15858,F,California,18
+15860,F,New York,46
+15862,F,California,24
+15864,F,California,17
+15867,M,New York,11
+15880,F,New York,33
+15881,M,New York,34
+15882,F,New York,45
+15885,F,California,39
+15889,F,California,21
+15894,M,Chicago,44
+15898,M,Chicago,27
+15899,F,Washington DC,24
+15910,F,California,8
+15916,F,Chicago,37
+15919,F,Washington DC,24
+15922,M,Chicago,29
+15923,F,Chicago,34
+15938,F,Chicago,34
+15939,F,California,11
+15940,F,California,32
+15945,F,New York,13
+15950,M,Chicago,44
+15953,M,New Jersey,23
+15955,F,California,49
+15965,F,Chicago,26
+15967,F,New York,12
+15971,F,Chicago,39
+15973,M,Chicago,9
+15981,F,California,13
+15983,M,New York,25
+15984,F,California,25
+15987,F,California,32
+15996,F,Chicago,26
+15998,F,New York,16
+16003,F,California,10
+16010,M,California,5
+16011,M,New Jersey,10
+16013,M,New York,31
+16016,M,California,19
+16019,F,California,34
+16029,F,Washington DC,40
+16030,F,New York,50
+16033,F,Chicago,48
+16034,F,New York,26
+16037,F,California,15
+16042,F,Chicago,16
+16043,F,California,19
+16048,M,New Jersey,12
+16059,M,Chicago,44
+16062,F,New York,20
+16065,F,New York,41
+16081,M,New York,14
+16083,M,California,21
+16085,M,California,15
+16086,F,New York,47
+16094,F,Chicago,16
+16098,M,Chicago,49
+16109,F,New York,50
+16110,M,Chicago,29
+16112,F,Chicago,16
+16122,M,California,43
+16124,F,New York,34
+16125,M,California,22
+16133,F,New Jersey,22
+16134,F,New York,5
+16138,F,California,20
+16140,F,California,34
+16143,F,California,9
+16145,F,California,9
+16150,F,Washington DC,34
+16153,M,Chicago,29
+16156,F,New York,24
+16161,M,New York,10
+16163,F,Chicago,22
+16168,M,Washington DC,24
+16186,F,New York,18
+16191,M,Chicago,19
+16202,F,New York,44
+16203,M,California,9
+16206,F,California,28
+16210,M,New York,49
+16218,M,Chicago,40
+16221,F,California,9
+16222,F,New York,45
+16233,F,New York,23
+16235,M,California,34
+16241,M,New York,34
+16244,F,New York,36
+16250,F,California,30
+16252,F,Chicago,37
+16255,M,Chicago,7
+16262,M,California,11
+16265,M,California,38
+16270,F,Chicago,37
+16271,M,New York,24
+16274,F,California,43
+16279,F,Chicago,40
+16282,F,California,20
+16293,M,Chicago,13
+16303,F,Chicago,12
+16306,M,New York,13
+16315,M,California,35
+16316,F,Chicago,44
+16321,M,New York,18
+16326,M,Washington DC,6
+16327,M,California,44
+16333,F,New York,41
+16350,F,Chicago,31
+16351,F,New York,20
+16353,M,Washington DC,6
+16359,F,New York,49
+16365,F,California,49
+16367,M,California,20
+16378,F,Chicago,4
+16385,M,California,19
+16387,F,California,20
+16393,F,Chicago,20
+16395,M,Washington DC,18
+16401,M,Chicago,40
+16402,M,Chicago,31
+16403,F,California,26
+16405,F,California,20
+16407,M,California,48
+16409,F,Chicago,45
+16411,F,Chicago,40
+16419,F,California,50
+16422,F,California,35
+16424,M,New Jersey,29
+16442,F,New York,46
+16455,F,Chicago,23
+16456,M,California,47
+16458,M,Chicago,12
+16470,F,New York,13
+16473,F,Chicago,36
+16477,F,Washington DC,50
+16493,F,California,37
+16496,M,California,16
+16497,F,California,16
+16499,F,Chicago,31
+16500,M,New Jersey,6
+16503,F,Chicago,29
+16510,F,California,39
+16515,F,New Jersey,19
+16519,F,Chicago,45
+16520,F,Washington DC,37
+16523,M,New York,6
+16525,F,California,47
+16531,M,New Jersey,28
+16532,F,New York,7
+16539,M,California,2
+16546,F,California,42
+16549,F,New Jersey,17
+16550,F,New York,34
+16551,F,California,10
+16552,F,California,27
+16553,M,Chicago,39
+16554,F,Chicago,4
+16556,F,New York,19
+16558,M,California,35
+16560,M,California,49
+16565,F,Chicago,2
+16567,F,California,20
+16570,M,New York,15
+16579,M,California,50
+16583,F,California,27
+16593,F,Chicago,4
+16596,F,New York,18
+16600,M,Chicago,32
+16607,F,California,31
+16612,F,California,17
+16618,F,New York,11
+16634,F,New York,33
+16638,F,New York,34
+16654,F,California,15
+16655,M,Chicago,40
+16656,F,Chicago,46
+16658,F,Chicago,40
+16660,F,New Jersey,3
+16665,F,Chicago,31
+16670,F,Chicago,48
+16676,F,New York,4
+16679,M,New York,28
+16684,M,California,43
+16686,M,New York,31
+16700,M,New York,7
+16701,F,Washington DC,14
+16705,F,California,18
+16710,F,New York,30
+16711,F,Chicago,34
+16713,M,Chicago,5
+16714,M,New Jersey,38
+16716,F,California,44
+16717,F,New York,42
+16718,F,California,39
+16719,F,New York,40
+16722,F,New Jersey,45
+16725,F,Chicago,48
+16726,F,California,19
+16727,F,California,11
+16730,F,Washington DC,9
+16735,M,New Jersey,42
+16743,F,California,9
+16745,F,New York,29
+16746,M,New York,16
+16748,M,Chicago,41
+16752,M,New York,42
+16754,F,New Jersey,5
+16755,F,California,33
+16757,F,Chicago,22
+16767,M,Washington DC,29
+16770,F,Chicago,26
+16771,M,Chicago,39
+16775,F,Chicago,19
+16779,M,Washington DC,11
+16781,F,New York,38
+16782,F,New York,45
+16791,F,Chicago,7
+16795,F,California,20
+16805,F,Chicago,15
+16810,F,New York,12
+16812,F,New York,40
+16814,M,California,22
+16816,F,Chicago,31
+16817,M,California,20
+16833,F,California,46
+16835,M,Chicago,11
+16839,F,New York,10
+16843,M,New York,31
+16850,M,California,22
+16858,F,Chicago,47
+16861,F,New York,41
+16863,F,Chicago,22
+16873,M,California,6
+16875,F,California,3
+16882,M,Chicago,28
+16883,F,Washington DC,37
+16885,M,New York,27
+16889,F,Chicago,23
+16891,M,Chicago,12
+16892,M,Chicago,16
+16893,F,New York,50
+16897,M,New Jersey,49
+16898,M,Chicago,40
+16899,F,Chicago,36
+16904,F,California,17
+16905,F,New York,33
+16907,F,California,16
+16912,F,Washington DC,16
+16916,F,New York,7
+16918,M,Washington DC,47
+16919,F,New York,10
+16923,F,New York,23
+16926,M,California,48
+16927,F,Chicago,45
+16928,F,California,19
+16931,F,New Jersey,37
+16938,F,New Jersey,7
+16943,M,Washington DC,34
+16945,F,Chicago,9
+16948,F,Chicago,2
+16949,M,New York,44
+16950,F,Chicago,26
+16954,F,California,6
+16955,F,New York,15
+16983,F,New York,21
+16985,F,Chicago,5
+16992,F,California,7
+16995,F,California,50
+16996,F,New York,13
+16997,F,New Jersey,35
+17001,F,California,18
+17007,F,Chicago,3
+17017,M,California,40
+17018,M,Chicago,26
+17019,M,New York,25
+17025,F,Chicago,45
+17026,M,California,23
+17027,F,California,32
+17033,M,California,47
+17035,F,New York,10
+17041,F,New York,15
+17044,F,Washington DC,29
+17048,F,Chicago,39
+17059,M,California,24
+17062,M,Chicago,44
+17064,M,Chicago,7
+17068,F,Washington DC,31
+17069,F,California,10
+17071,F,Chicago,15
+17075,F,California,24
+17076,M,New York,46
+17082,F,California,30
+17085,F,California,19
+17090,F,New Jersey,23
+17091,F,California,37
+17094,M,Chicago,35
+17095,M,California,35
+17097,M,California,33
+17105,F,New Jersey,38
+17114,M,California,19
+17118,F,New Jersey,49
+17126,F,Chicago,32
+17128,F,New York,47
+17135,F,California,45
+17146,M,California,5
+17147,F,Chicago,24
+17158,M,California,17
+17179,F,New Jersey,31
+17180,F,Chicago,35
+17181,F,New York,49
+17188,M,Chicago,8
+17189,F,New York,42
+17191,M,Chicago,13
+17194,F,New Jersey,19
+17198,F,New York,18
+17204,F,Chicago,29
+17211,F,Chicago,29
+17213,M,Chicago,25
+17214,F,California,28
+17218,F,Chicago,31
+17220,F,New York,19
+17223,F,California,10
+17226,F,Chicago,22
+17227,F,New Jersey,19
+17228,M,Chicago,42
+17230,M,California,29
+17231,F,California,5
+17235,M,California,12
+17236,F,California,28
+17238,F,Chicago,20
+17239,F,California,28
+17243,M,Chicago,9
+17251,M,California,46
+17256,F,New York,43
+17259,M,Chicago,8
+17262,F,California,22
+17277,F,California,31
+17284,F,New York,38
+17287,F,Washington DC,45
+17288,M,California,3
+17291,F,Chicago,14
+17293,M,Chicago,16
+17303,F,Chicago,39
+17306,F,California,9
+17307,F,New York,17
+17311,F,California,6
+17314,M,Washington DC,24
+17315,F,New York,10
+17320,F,California,40
+17324,M,New Jersey,49
+17329,F,Chicago,9
+17334,F,Washington DC,8
+17337,F,California,44
+17338,F,New Jersey,40
+17339,F,California,21
+17340,F,California,36
+17341,F,New York,13
+17343,M,New York,32
+17346,F,New Jersey,12
+17356,F,Chicago,8
+17358,F,Chicago,6
+17362,F,California,46
+17364,M,New York,39
+17365,F,New York,11
+17368,M,Chicago,8
+17371,M,New Jersey,24
+17372,F,New York,4
+17373,M,New Jersey,11
+17375,M,New Jersey,21
+17376,F,New Jersey,34
+17377,M,Chicago,34
+17381,M,New Jersey,17
+17389,F,New York,2
+17392,M,Chicago,6
+17396,F,California,13
+17400,F,California,45
+17402,F,California,37
+17404,F,New Jersey,11
+17406,F,Chicago,3
+17411,F,Chicago,16
+17412,F,California,19
+17418,M,Chicago,26
+17419,F,New York,48
+17420,F,New York,19
+17428,F,California,14
+17430,F,Chicago,36
+17431,M,Chicago,7
+17442,M,California,34
+17446,F,New York,42
+17449,F,Chicago,24
+17450,F,California,17
+17454,M,New Jersey,15
+17456,F,New Jersey,34
+17457,F,Chicago,47
+17460,F,California,35
+17463,F,New York,27
+17470,F,California,48
+17491,F,New Jersey,31
+17496,F,Chicago,7
+17504,F,Chicago,9
+17507,F,California,25
+17511,F,Chicago,25
+17515,F,California,44
+17517,F,California,20
+17519,F,New Jersey,46
+17524,F,California,4
+17525,M,New York,11
+17526,M,California,22
+17530,F,Chicago,28
+17540,F,New York,37
+17547,M,Chicago,41
+17548,M,Chicago,50
+17551,M,Chicago,32
+17552,F,New York,44
+17555,F,Chicago,27
+17560,F,California,19
+17567,F,California,9
+17569,F,California,41
+17572,F,Chicago,49
+17576,F,California,23
+17580,M,Chicago,30
+17581,M,California,25
+17585,F,California,26
+17591,F,New York,25
+17593,F,New York,22
+17596,F,California,38
+17602,M,Chicago,40
+17604,F,California,28
+17609,M,New York,21
+17611,M,New York,26
+17616,F,New York,6
+17618,F,Chicago,17
+17619,F,New York,30
+17621,M,California,25
+17629,F,New York,11
+17633,F,Chicago,17
+17634,F,Chicago,32
+17643,F,California,33
+17644,F,Chicago,5
+17646,M,New Jersey,13
+17655,F,New York,2
+17659,F,California,33
+17671,F,New York,34
+17672,M,California,39
+17673,F,Chicago,12
+17674,M,Chicago,2
+17675,F,New York,17
+17676,M,New York,15
+17677,M,New York,3
+17682,M,Chicago,39
+17685,M,Washington DC,37
+17690,F,Chicago,6
+17691,F,Chicago,48
+17692,F,New Jersey,11
+17696,F,California,2
+17700,F,New York,21
+17702,F,Chicago,28
+17706,M,New Jersey,29
+17707,F,Chicago,4
+17708,M,New York,44
+17714,F,New York,6
+17720,F,Chicago,28
+17722,F,Chicago,12
+17730,F,Chicago,30
+17732,F,Chicago,8
+17735,M,New Jersey,49
+17739,F,California,7
+17742,F,Chicago,35
+17744,F,New York,42
+17752,F,California,38
+17757,F,New York,45
+17760,F,New Jersey,45
+17769,M,New York,32
+17771,F,New York,33
+17786,F,California,9
+17787,M,California,8
+17790,F,Washington DC,34
+17796,F,Washington DC,5
+17799,F,Chicago,14
+17800,F,Chicago,12
+17802,F,California,13
+17809,F,New Jersey,24
+17811,M,California,35
+17812,M,Chicago,20
+17816,F,Chicago,29
+17819,M,Chicago,13
+17820,F,Chicago,35
+17827,M,California,32
+17838,F,California,14
+17841,M,California,21
+17848,M,Chicago,25
+17849,M,California,8
+17850,M,Chicago,12
+17855,F,New York,13
+17857,M,Chicago,47
+17858,M,Chicago,34
+17860,F,New Jersey,49
+17861,F,Chicago,37
+17862,F,Chicago,17
+17863,F,Chicago,50
+17865,M,Chicago,12
+17869,M,California,50
+17870,M,New Jersey,40
+17873,M,California,26
+17880,M,California,12
+17884,F,Chicago,37
+17888,M,New York,37
+17889,F,New Jersey,40
+17890,F,Chicago,27
+17894,F,California,37
+17897,M,Washington DC,19
+17905,M,New York,42
+17908,F,California,15
+17912,M,New Jersey,7
+17913,F,New York,29
+17917,F,California,40
+17920,F,California,18
+17924,M,New Jersey,26
+17925,M,New York,12
+17929,M,California,4
+17937,M,New York,38
+17949,F,New Jersey,15
+17950,F,New York,39
+17951,F,Chicago,36
+17954,F,New York,22
+17961,F,California,10
+17964,M,New Jersey,5
+17965,F,Chicago,7
+17967,F,Chicago,6
+17968,M,New York,33
+17969,F,California,11
+17975,M,Chicago,6
+17976,M,Washington DC,12
+17978,F,Chicago,15
+17980,M,New York,47
+17988,F,Chicago,45
+17990,F,New York,20
+17999,F,New Jersey,30
+18004,F,Chicago,30
+18008,F,California,25
+18011,M,California,7
+18016,F,Chicago,16
+18017,M,Chicago,37
+18032,F,Chicago,37
+18037,M,New Jersey,46
+18041,M,Washington DC,30
+18043,F,New York,18
+18044,F,California,9
+18050,F,California,48
+18055,F,Washington DC,18
+18061,M,Washington DC,4
+18062,F,California,25
+18065,F,Chicago,47
+18069,F,Chicago,10
+18071,M,Chicago,24
+18074,F,California,10
+18075,F,New York,12
+18077,M,Chicago,34
+18085,M,Chicago,34
+18092,M,California,34
+18095,F,Chicago,14
+18097,F,New York,6
+18102,F,Chicago,48
+18106,F,California,49
+18109,F,New York,9
+18113,M,New York,3
+18116,F,Chicago,38
+18118,M,Chicago,24
+18119,F,California,20
+18125,F,Chicago,3
+18136,M,Chicago,28
+18141,M,California,28
+18144,F,California,26
+18145,F,Chicago,36
+18156,F,California,26
+18161,F,California,47
+18168,F,Chicago,5
+18171,M,New York,21
+18176,M,New York,19
+18178,F,New York,33
+18179,F,New York,6
+18190,M,California,8
+18193,F,California,31
+18198,F,Chicago,29
+18202,F,New Jersey,18
+18212,F,California,37
+18219,F,New York,32
+18223,M,Washington DC,44
+18225,F,New Jersey,28
+18226,F,New Jersey,40
+18229,M,New York,16
+18230,F,California,36
+18233,F,New Jersey,2
+18239,M,New York,20
+18245,F,Washington DC,5
+18250,M,Chicago,15
+18256,M,California,45
+18259,F,California,5
+18260,M,New York,43
+18269,M,Chicago,25
+18277,F,Chicago,47
+18283,F,New Jersey,36

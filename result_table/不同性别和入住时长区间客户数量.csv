@@ -1,0 +1,9 @@
+Gender,tenure_range,CustomerCount
+F,0-12 months,213
+F,13-24 months,234
+F,25-36 months,224
+F,Over 36 months,263
+M,0-12 months,114
+M,13-24 months,127
+M,25-36 months,142
+M,Over 36 months,151
